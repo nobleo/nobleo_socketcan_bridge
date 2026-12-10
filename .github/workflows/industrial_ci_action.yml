@@ -21,10 +21,13 @@ jobs:
       matrix:
         ROS_DISTRO:
           - jazzy
-          - kilted
-          - rolling
+          - lyrical
         ROS_REPO:
           - main
+        include:
+          # Rolling on Ubuntu resolute is only published to the testing repo
+          - ROS_DISTRO: rolling
+            ROS_REPO: testing
     env:
       CCACHE_DIR: "${{ github.workspace }}/.ccache"
     steps:

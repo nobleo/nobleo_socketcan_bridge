@@ -6,8 +6,8 @@
 Changelog for package nobleo_socketcan_bridge
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+1.1.0 (2026-12-17)
+------------------
 * Install public headers for downstream consumers (`#31 <https://github.com/nobleo/nobleo_socketcan_bridge/issues/31>`_)
 * Remove fmt as exec_depend (`#29 <https://github.com/nobleo/nobleo_socketcan_bridge/issues/29>`_)
 * Contributors: Plumezz, Tim Clephas

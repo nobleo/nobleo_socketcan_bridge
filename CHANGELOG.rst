@@ -6,6 +6,12 @@
 Changelog for package nobleo_socketcan_bridge
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* Install public headers for downstream consumers (`#31 <https://github.com/nobleo/nobleo_socketcan_bridge/issues/31>`_)
+* Remove fmt as exec_depend (`#29 <https://github.com/nobleo/nobleo_socketcan_bridge/issues/29>`_)
+* Contributors: Plumezz, Tim Clephas
+
 1.0.4 (2026-02-09)
 ------------------
 * Add extensive CAN diagnostics (`#26 <https://github.com/nobleo/nobleo_socketcan_bridge/issues/26>`_)

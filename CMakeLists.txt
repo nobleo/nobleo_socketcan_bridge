@@ -57,7 +57,7 @@ install(
 
 install(
   DIRECTORY include/
-  DESTINATION include
+  DESTINATION include/${PROJECT_NAME}
 )
 
 # EventsExecutor is supported from rclcpp version 21 or greater (iron)

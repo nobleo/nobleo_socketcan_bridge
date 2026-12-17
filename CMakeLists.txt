@@ -55,6 +55,11 @@ install(
   RUNTIME DESTINATION bin
 )
 
+install(
+  DIRECTORY include/
+  DESTINATION include/${PROJECT_NAME}
+)
+
 # EventsExecutor is supported from rclcpp version 21 or greater (iron)
 if(rclcpp_VERSION_MAJOR GREATER_EQUAL 21)
   message(STATUS "EventsExecutor support enabled")
